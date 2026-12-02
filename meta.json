@@ -1,0 +1,9 @@
+{
+  "name": "GIF it to me Baby",
+  "subdomain": "gifit.michels.world",
+  "tagline": "TODO (exakter Wortlaut nicht sicher notiert, bitte aus index.html/README prüfen)",
+  "description": "Verwandelt Bilder in animierte GIFs oder bearbeitet bestehende GIFs – inkl. Morph/Warp- und Zuschnitt-Werkzeug.",
+  "icon": "/icons/logo.png",
+  "version": "0.5.0",
+  "tags": ["gif", "animation", "bilder"]
+}
