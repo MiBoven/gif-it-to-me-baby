@@ -1,6 +1,6 @@
 {
-  "name": "GIF it to me Baby",
-  "short_name": "GIF it to me Baby",
+  "name": "GIF it",
+  "short_name": "GIF it",
   "description": "Turns images into an animated GIF, or edits an existing GIF — entirely in your browser.",
   "start_url": "/",
   "scope": "/",

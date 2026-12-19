@@ -1,6 +1,6 @@
-# GIF it to me Baby
+# GIF it
 
-A tiny, privacy-friendly web app that turns images into an animated GIF — or edits an existing one — entirely in your browser. No files are ever uploaded to a server.
+*GIF it to me Baby* — a tiny, privacy-friendly web app that turns images into an animated GIF — or edits an existing one — entirely in your browser. No files are ever uploaded to a server.
 
 **Live at:** [gifit.michels.world](https://gifit.michels.world)
 

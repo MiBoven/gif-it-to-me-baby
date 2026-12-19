@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to GIF it to me Baby are documented here.
+All notable changes to GIF it are documented here.
+
+## 0.5.1 — 2026-12-19 — Rename
+
+- App renamed to **GIF it**; "GIF it to me Baby" is now the subtitle
+- Fixed: meta.json tagline still held a placeholder, so the Michels Apps hub showed a TODO text instead of the subtitle
 
 ## 0.5.0 — 2026-11-04 — Canvas format, crop & full resolution
 
